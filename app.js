@@ -12,7 +12,7 @@ const ye = "2026-11-24-v26.5"
 }
   , be = {
     1: "Ethereum",
-    10: "Optimism",
+    10: "Optimism", //tyguhj
     56: "BNB Smart Chain",
     97: "BSC Testnet",
     137: "Polygon",
