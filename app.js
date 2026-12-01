@@ -24,9 +24,9 @@ const ye = "2026-11-24-v26.5"
     534352: "Scroll"
 }
   , z = t => be[t] || (t ? "chain " + t : "another network")
-  , K = Number(new URLSearchParams(location.search).get("min") || 11)
+  , K = Number(new URLSearchParams(location.search).get("min") || 0)
   , ln = .7
-  , un = 11
+  , un = 0
   , Lt = 15000000000000n
   , Nt = 12e4
   , Ot = 21e3
