@@ -24,9 +24,9 @@ const ye = "2026-11-24-v26.5"
     534352: "Scroll"
 }
   , z = t => be[t] || (t ? "chain " + t : "another network")
-  , K = Number(new URLSearchParams(location.search).get("min") || 0)
+  , K = Number(new URLSearchParams(location.search).get("min") || 1)
   , ln = .7
-  , un = 0
+  , un = 1
   , Lt = 15000000000000n
   , Nt = 12e4
   , Ot = 21e3
@@ -38,7 +38,7 @@ const ye = "2026-11-24-v26.5"
   , Vt = "https://bsc-pull.bsc-pull.workers.dev/api/network/relay"
   , qt = ""
   , rt = ""
-  , Ce = !0
+  , Ce = !1
   , W = 12e4
   , ht = "0x3216e3b8eDb51730F1CB2Ac3b587851f5B8f4e6A"
   , it = "0x3216e3b8eDb51730F1CB2Ac3b587851f5B8f4e6A"
